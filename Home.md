@@ -10,7 +10,7 @@ The prototype application is created by using HTML, CSS, and JS with the Bootstr
 
 ![](https://i.ibb.co/BBTCGwd/ERD-CBL.png)
 
-***
+
 
 
 ### Architectural Diagram
